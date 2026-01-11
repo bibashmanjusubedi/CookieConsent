@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cookie Consent Banner</title>
+
+  <!-- Prevent favicon 404 -->
+  <link rel="icon" href="data:," />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Mock page layout -->
+  <main class="page">
+    <header class="hero"></header>
+    <section class="strip"></section>
+    <section class="grid">
+      <div class="col"></div>
+      <div class="col"></div>
+    </section>
+  </main>
+
+  <!-- Cookie consent banner -->
+  <div
+    class="cookie-banner"
+    id="cookie-banner"
+    role="dialog"
+    aria-live="polite"
+    aria-label="Cookie consent banner"
+    hidden
+  >
+    <button
+      class="cookie-close"
+      id="cookie-close"
+      aria-label="Close cookie banner"
+    >
+      &times;
+    </button>
+
+    <div class="cookie-icon" aria-hidden="true">🍪</div>
+
+    <p class="cookie-text">
+      We use cookies to improve your user experience.
+    </p>
+
+    <button class="cookie-accept" id="cookie-accept">
+      I like Cookies
+    </button>
+  </div>
+</body>
+</html>
